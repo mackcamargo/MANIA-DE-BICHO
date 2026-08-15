@@ -1,0 +1,6 @@
+{
+  "name": "Mania de Bicho Veterinária",
+  "description": "Landing page oficial da Mania de Bicho Veterinária, localizada em Cosmos, Rio de Janeiro (Caminho de Tutóia, 1980), com painel administrativo e suporte a upload direto via Supabase e localStorage.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
